@@ -11,12 +11,31 @@
 * drone
 
 ## 2. What are the different types and sizes of UAVs/UAS described in the lecture?
+### 1. Types
+* Fixed Wing
+* VTOL (Vertical Take-off and Landing)
+* Hybrid
+* Aerostat
 
-###
+### 2. Size
+* Large
+* Medium
+* Small
+* Micro
 
 ## 3. What are some of the key topics covered on the FAA drone certification test?
-
-###
+* FAA Drone Laws
+* National Airspace System (NAS)
+* Reading Sectional Charts
+* Airport Operations
+* Weather & Micrometeorology
+* Flying a Drone at Night
+* sUAS Loading and Performance
+* Emergency Procedures
+* Crew Resource Management
+* Radio Communications
+* Effects of Drugs & Alcohol
+* Aeronautical Decision-Making
 
 ## 4. What are the differences between recreational and non-recreational/commercial drone operations in terms of pilot requirements?
 
