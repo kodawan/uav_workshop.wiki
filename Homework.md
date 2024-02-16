@@ -1,8 +1,14 @@
 # 17/02/2024, Questions and answers
 
 ## 1. What are some of the different names used to describe UAVs/UAS?
-
-### 
+* radio controlled vehicle 
+* remotely piloted vehicle (RPV) 
+* remote controlled vehicle
+* autonomous controlled vehicle
+* pilotless vehicle
+* unmanned aerial vehicle (UAV)
+* unmanned aircraft system (UAS) 
+* drone
 
 ## 2. What are the different types and sizes of UAVs/UAS described in the lecture?
 
