@@ -20,7 +20,8 @@
 
 ## 4. What are the differences between recreational and non-recreational/commercial drone operations in terms of pilot requirements?
 
-###
+* ![image](https://github.com/kodawan/uav_workshop/assets/70686753/1f11d026-1fe0-46a3-9dec-e3d111ba3273)
+
 
 ## 5. Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?
 
