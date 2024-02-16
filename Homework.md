@@ -25,5 +25,14 @@
 
 ## 5. Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?
 
-###
+* Do not fly at night.
+* Do not fly where there is low visibility or yellow dust.
+* Do not fly beyond your line of sight.
+* Do not fly higher than 150 meters (492 feet).
+* Do not fly over people or around crowded areas.
+* Do not fly within 5.5 kilometers (3.5 miles) of airfields or in areas where
+aircraft are operating.
+* Drones may not be flown near Seoul Plaza, military installations, power
+plants, or areas of facilities related to national security such as the Blue
+House. Most of Seoul is designated as prohibited airspace.
 
